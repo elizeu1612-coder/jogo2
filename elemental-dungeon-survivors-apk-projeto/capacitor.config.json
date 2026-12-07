@@ -1,0 +1,7 @@
+{
+  "appId": "com.elementaldungeon.survivors",
+  "appName": "Elemental Dungeon Survivors",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "backgroundColor": "#05040c"
+}
